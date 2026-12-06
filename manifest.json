@@ -1,0 +1,27 @@
+{
+  "slug": "stripe-smart-tax-compliance-optimizer-pro",
+  "name": "Stripe Smart Tax Compliance Optimizer Pro",
+  "platform": "stripe",
+  "niche": "Stripe App Marketplace • Tax Compliance",
+  "pitch_summary": "Optimize tax compliance with automated calculations for Stripe Tax, ensuring accurate CPF/CNPJ mod-11 validation and reducing audit risks by up to 30%. Streamline your financial operations with real-time tax reporting and compliance checks.",
+  "price_display": "$149/mo",
+  "actions": [
+    "validate_cpf_cnpj",
+    "calculate_tax_liability",
+    "generate_tax_report"
+  ],
+  "sample_payload": {
+    "cpf": "12345678909",
+    "cnpj": "12345678000195",
+    "transaction_amount": 1000,
+    "currency": "BRL",
+    "tax_rate": 0.18,
+    "is_audit": true
+  },
+  "scopes": [
+    "read_write_transfers",
+    "read_write_customers",
+    "read_write_invoices"
+  ],
+  "payment_url": "https://buy.stripe.com/5kQ3cxgMFg8GaWoawj9N11h"
+}
